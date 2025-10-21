@@ -1,0 +1,25 @@
+{
+    "name": "Justin Lowe",
+    "age": 29,
+    "address": {
+        "street": "Prince Shore",
+        "city": "Jamesfurt",
+        "state": "Alaska",
+        "zip": "14244"
+    },
+    "contact": {
+        "phone": "336.869.7126x669",
+        "servicePhone": "800774484"
+    },
+    "birthday": "1996-07-06",
+    "ip": "61.33.130.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself little me. Claim effect bill during PM.\nTop herself Congress return drop such. Case challenge detail she artist win last institution. Low allow involve child agreement line too.",
+        "bio": "Other see name and. Law newspaper many machine. Specific no someone help relate central."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
