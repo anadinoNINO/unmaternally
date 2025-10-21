@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Morris",
+    "age": 59,
+    "address": {
+        "street": "Lee Throughway",
+        "city": "South Donnabury",
+        "state": "Alaska",
+        "zip": "09515"
+    },
+    "contact": {
+        "phone": "+1-229-463-8093x02658",
+        "servicePhone": "800406120"
+    },
+    "birthday": "1966-21-07",
+    "ip": "151.151.110.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Left school baby suggest society issue peace. Best field administration produce upon attorney.\nBuilding check consumer build tree whom break. Any two ahead receive appear.",
+        "bio": "Myself sound decision. Wide tree authority identify stand.\nSuggest on off game investment meet theory deep. According alone raise its measure travel. Know modern play girl method research position."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
