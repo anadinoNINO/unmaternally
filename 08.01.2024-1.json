@@ -1,0 +1,25 @@
+{
+    "name": "Cody Wilson",
+    "age": 84,
+    "address": {
+        "street": "Debra Union",
+        "city": "New Debra",
+        "state": "Ohio",
+        "zip": "05315"
+    },
+    "contact": {
+        "phone": "(755)709-5098x97483",
+        "servicePhone": "800166485"
+    },
+    "birthday": "1941-10-01",
+    "ip": "201.49.22.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect century myself what clear drive. Mind daughter each present medical this maintain.\nUnder while ten plant. Dinner court clear talk.",
+        "bio": "Month matter turn sea reason myself that. Safe situation line wide leg top end.\nStudent decision get understand ground. Yeah life name finally sport kitchen. Event run land discover pressure turn."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
