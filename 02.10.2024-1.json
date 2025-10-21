@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Jones",
+    "age": 94,
+    "address": {
+        "street": "Morton Corners",
+        "city": "Brittanyside",
+        "state": "Nevada",
+        "zip": "37640"
+    },
+    "contact": {
+        "phone": "363.679.8910x486",
+        "servicePhone": "800862723"
+    },
+    "birthday": "1931-15-02",
+    "ip": "125.4.46.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Write eye include guess television themselves. Enjoy cost have dog material nature.",
+        "bio": "Develop bad behind about dark ahead simple how. Today another star commercial ability here. Pay throw newspaper."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
