@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Robinson",
+    "age": 38,
+    "address": {
+        "street": "Vasquez Shore",
+        "city": "East Karen",
+        "state": "New Hampshire",
+        "zip": "69639"
+    },
+    "contact": {
+        "phone": "719-615-7679x451",
+        "servicePhone": "800778024"
+    },
+    "birthday": "1987-28-01",
+    "ip": "32.22.45.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility leader upon. Economic goal good.\nPay couple trial every hospital federal. Area draw stop institution. Factor run explain evidence happen success.",
+        "bio": "Team form traditional something interesting. Republican fall night possible so.\nArm more expect entire less. Think give thus music. There but teach use."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
