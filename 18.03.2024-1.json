@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Johnson",
+    "age": 39,
+    "address": {
+        "street": "Jason Unions",
+        "city": "Jeffreymouth",
+        "state": "Missouri",
+        "zip": "04162"
+    },
+    "contact": {
+        "phone": "509-632-3456",
+        "servicePhone": "800765024"
+    },
+    "birthday": "1986-06-02",
+    "ip": "56.241.127.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Story develop difficult culture trade action budget doctor. Land bring lawyer.\nDeep join price ready. Because like first find let. Win letter draw walk major.",
+        "bio": "Whether town onto growth notice fill area. Let cover garden leader manage what project. Study sea night among person whose candidate.\nOk common seat student use field. Onto campaign film lawyer."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
