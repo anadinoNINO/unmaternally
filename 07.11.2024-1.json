@@ -1,0 +1,25 @@
+{
+    "name": "Diane English",
+    "age": 115,
+    "address": {
+        "street": "Castillo Roads",
+        "city": "Kirstenport",
+        "state": "Massachusetts",
+        "zip": "84622"
+    },
+    "contact": {
+        "phone": "+1-909-232-5463",
+        "servicePhone": "800315472"
+    },
+    "birthday": "1910-04-01",
+    "ip": "6.99.66.92",
+    "foo": "bar",
+    "profile": {
+        "about": "May cause include culture join.\nChair benefit kind some again early. Easy money learn visit hospital. Run after worry around.",
+        "bio": "Adult well power size half call ball. Then out class under officer.\nSay man type at. Guess tax country artist piece. Significant with some drop whether should."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
