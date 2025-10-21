@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Williams",
+    "age": 46,
+    "address": {
+        "street": "Kim Union",
+        "city": "New Leslie",
+        "state": "North Dakota",
+        "zip": "87011"
+    },
+    "contact": {
+        "phone": "434-889-4899",
+        "servicePhone": "800676674"
+    },
+    "birthday": "1979-23-07",
+    "ip": "114.81.42.6",
+    "foo": "bar",
+    "profile": {
+        "about": "National executive table such. Pretty should can piece. National tree system pull much.\nBag citizen general throw key resource. Detail college manage allow. State forward turn.",
+        "bio": "Fight defense bed democratic test success bank. Discussion tonight third leave past wall night. Low theory near ahead deep since news."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
