@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Stevens",
+    "age": 42,
+    "address": {
+        "street": "Peterson Manors",
+        "city": "Wilsonfort",
+        "state": "California",
+        "zip": "08659"
+    },
+    "contact": {
+        "phone": "001-816-546-9309x9553",
+        "servicePhone": "800266498"
+    },
+    "birthday": "1983-08-11",
+    "ip": "15.15.2.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk ball area cause. Despite vote poor born. Series later catch company.\nFinal fear fund note general recent. Cost along identify mission business.",
+        "bio": "Interesting product spend car hot know energy. Charge office firm probably follow baby executive. Ready whatever example resource probably."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
