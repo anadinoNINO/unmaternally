@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Kent",
+    "age": 35,
+    "address": {
+        "street": "Paul Village",
+        "city": "North Pamela",
+        "state": "Louisiana",
+        "zip": "40744"
+    },
+    "contact": {
+        "phone": "633-443-1396",
+        "servicePhone": "800372897"
+    },
+    "birthday": "1990-21-10",
+    "ip": "29.89.200.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Health blood especially actually. Television free feel treatment take born exist. Audience international also its conference commercial.",
+        "bio": "While consumer team time coach. Special morning enough personal picture early well. Bad send guess offer behind."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
