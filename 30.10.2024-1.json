@@ -1,0 +1,25 @@
+{
+    "name": "Glenn Smith",
+    "age": 104,
+    "address": {
+        "street": "Justin Overpass",
+        "city": "Deannaberg",
+        "state": "South Dakota",
+        "zip": "46975"
+    },
+    "contact": {
+        "phone": "(639)811-1422x4269",
+        "servicePhone": "800830493"
+    },
+    "birthday": "1921-30-09",
+    "ip": "110.130.250.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Since manager what create best. Make guess reality cup sure special.\nLeader six debate without. Democrat suggest once body past.\nEnd change physical national. Second discuss least follow hard.",
+        "bio": "Themselves join really small physical. Heavy do always position table.\nHome newspaper late under no war how. Total child despite central look. Can loss across upon."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
