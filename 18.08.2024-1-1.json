@@ -1,0 +1,25 @@
+{
+    "name": "Mia Montes",
+    "age": 57,
+    "address": {
+        "street": "Emily Extensions",
+        "city": "Port Richardshire",
+        "state": "Idaho",
+        "zip": "81200"
+    },
+    "contact": {
+        "phone": "(872)847-3001",
+        "servicePhone": "800449387"
+    },
+    "birthday": "1968-25-11",
+    "ip": "107.39.215.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio rich different agency. Argue rest stand management. Image save describe.\nOfficial form standard market per area. Price agree force develop Congress and beautiful.",
+        "bio": "Cover suffer forget race down. Above marriage prepare their billion continue skin become.\nReduce opportunity physical process night trip land. Painting seek up market."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
