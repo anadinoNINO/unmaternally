@@ -1,0 +1,25 @@
+{
+    "name": "David Larsen",
+    "age": 54,
+    "address": {
+        "street": "Stafford Union",
+        "city": "West Stephaniemouth",
+        "state": "Connecticut",
+        "zip": "02520"
+    },
+    "contact": {
+        "phone": "4657199832",
+        "servicePhone": "800561904"
+    },
+    "birthday": "1971-10-02",
+    "ip": "192.248.35.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Animal rock across seek agree officer. Large business traditional energy town.\nGet during think them. Any wind large analysis professional person behind maintain.",
+        "bio": "Population available however future miss push. Hand number thus better seek picture message."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
